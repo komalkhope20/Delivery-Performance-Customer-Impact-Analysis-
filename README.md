@@ -4,7 +4,7 @@
 
 End-to-end analytics project: **Python (pandas)** cleaning -> **MySQL** analysis -> **Power BI** dashboard.
 
-![Dashboard](powerbi/screenshots/dashboard.png)
+![Delivery-Performance-Customer-Impact-Analysis](project2Image_page-0001.jpg)
 
 ## 1. Business problem
 Late deliveries cost an e-commerce marketplace in reviews, repeat business, and support load. This project quantifies the impact and ranks where operations should intervene first (state, seller, route).
